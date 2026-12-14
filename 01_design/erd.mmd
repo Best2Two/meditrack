@@ -1,8 +1,0 @@
-erDiagram
-  DEPARTMENTS ||--o{ DOCTORS : has
-  DOCTORS ||--o{ APPOINTMENTS : sees
-  PATIENTS ||--o{ APPOINTMENTS : books
-  APPOINTMENTS ||--o{ PRESCRIPTIONS : produces
-  MEDICATIONS ||--o{ PRESCRIPTIONS : used_in
-  APPOINTMENTS ||--|| BILLS : has
-  BILLS ||--o{ PAYMENTS : settled_by
